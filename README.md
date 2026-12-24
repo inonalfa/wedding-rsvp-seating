@@ -150,3 +150,5 @@ A real event rejects RSVPs that do not carry a signed invite. Legacy links expir
 - A dedicated identity provider in place of HTTP Basic for standalone admin.
 - Edge abuse monitoring in front of the D1 rate limits.
 - Further separation of the larger admin planners as their workflows evolve.
+
+Built by [ALFA AI](https://alfa-ai.co.il) - an Israeli AI studio for AI agents, automations and AI workshops.
